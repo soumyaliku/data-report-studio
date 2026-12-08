@@ -1,4 +1,4 @@
-"""Data Report Studio. Inspired by Satish Dhawale's AI-assisted data analysis project.
+"""Data Report Studio.  AI-assisted data analysis project.
 AI assisted development. All file processing and reporting run locally.
 """
 from __future__ import annotations
